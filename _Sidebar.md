@@ -1,0 +1,6 @@
+- Frontend
+   - [[Parser]]
+- Processor 
+   - [[Hash-Join]]
+- Storage
+   - [[Buffer-Manager]]
