@@ -1,6 +1,7 @@
-- Frontend
-   - [[Parser]]
-- Processor 
-   - [[Hash-Join]]
-- Storage
-   - [[Buffer-Manager]]
+- **Frontend**
+   - [Parser](../Parser)
+- **Processor**
+   - [Hash Join](../Hash-Join)
+- **Storage**
+   - [Columns and Lists](../Columns-n-Lists)
+   - [Buffer Manager](../Buffer-Manager)
