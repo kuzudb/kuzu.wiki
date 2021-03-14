@@ -4,4 +4,7 @@
    - [Hash Join](../wiki/Hash-Join)
 - **Storage**
    - [Columns and Lists](../wiki/Columns-and-Lists)
+   - [Node and Rel Stores](../wiki/Node-and-Rel-Store)
+   - [Catalog](../wiki/Catalog)
+   - [Graph](../wiki/Graph)
    - [Buffer Manager](../wiki/Buffer-Manager)
