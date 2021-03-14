@@ -1,7 +1,7 @@
 - **Frontend**
-   - [Parser](../Parser)
+   - [Parser](../wiki/Parser)
 - **Processor**
    - [Hash Join](../wiki/Hash-Join)
 - **Storage**
-   - [Columns and Lists](../Columns-n-Lists)
-   - [Buffer Manager](../Buffer-Manager)
+   - [Columns and Lists](../wiki/Columns-n-Lists)
+   - [Buffer Manager](../wiki/Buffer-Manager)
