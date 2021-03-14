@@ -3,5 +3,5 @@
 - **Processor**
    - [Hash Join](../wiki/Hash-Join)
 - **Storage**
-   - [Columns and Lists](../wiki/Columns-n-Lists)
+   - [Columns and Lists](../wiki/Columns-and-Lists)
    - [Buffer Manager](../wiki/Buffer-Manager)
