@@ -1,6 +1,6 @@
 This page currently describes a simple non-parallel hash table in [PR#52](https://github.com/graphflowdb/graphflowdb/pull/52) for near future integration with hash join.
 
-## Hash Table Implementation
+## Build Hash Table
 ### Storage Layout
 
 The storage of a simple hash table is divided into two parts: tuple blocks (`htBlocks`) and directory (`htDirectory`).
@@ -21,5 +21,5 @@ During materialization, there are two cases for a list chunk:
 - If it's the key, we would duplicate tuples in build chunks;
 - Else, each list vector is treated as a variable-sized value in the tuple.
 
-## Hash Join Implementation
+## Probe Hash Table
 TODO.
