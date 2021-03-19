@@ -1,5 +1,6 @@
 - **Frontend**
    - [Parser](../wiki/Parser)
+   - [Binder](../wiki/Binder)
 - **Processor**
    - [Hash Join](../wiki/Hash-Join)
 - **Storage**
