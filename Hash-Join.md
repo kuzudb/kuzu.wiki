@@ -1,14 +1,22 @@
-This page currently describes a simple non-parallel hash table in [PR#52](https://github.com/graphflowdb/graphflowdb/pull/52) for near future integration with hash join.
+### Related PRs/Issues:
+- [PR#52](https://github.com/graphflowdb/graphflowdb/pull/52)
+- [PR#78](https://github.com/graphflowdb/graphflowdb/pull/78)
 
-## Build Hash Table
-### Storage Layout
+### TODOs:
+- [x] Join hash table
+- [ ] Single-thread join operator for INNER join type
+- [ ] Support of ANTI, SEMI, and OUTER join types
+- [ ] Multiple-threaded hash join operator
+
+### Build Hash Table
+#### Storage Layout
 
 The storage of a simple hash table is divided into two parts: tuple blocks (`htBlocks`) and directory (`htDirectory`).
 Tuple blocks hold all materialized tuples, and the directory contains slots with pointers. Inside tuple blocks, each tuple reserves a pointer space pointing to a previous tuple within the same hash slot, in this way, we implement a chain-based collision handling.
 For each tuple, the storage layout is: `|key|payloads|prev|`.
 Inside the tuple payloads, we might have variable-length items, whose content will be stored separately in the `overflowBlocks`.
 
-### The materialization of build side tuples
+#### The materialization of build side tuples
 
 Hash (based on the join key) can happen on both a flat vector and a list. For the join key, we only consider equality of nodeID for now (no join on property values, and no multiple join conditions).
 
@@ -21,5 +29,4 @@ During materialization, there are two cases for a list chunk:
 - If it's the key, we would duplicate tuples in build chunks;
 - Else, each list vector is treated as a variable-sized value in the tuple.
 
-## Probe Hash Table
-TODO.
+### Probe Hash Table
