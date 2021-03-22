@@ -7,6 +7,7 @@
 - [ ] Single-thread join operator for INNER join type
 - [ ] Support of ANTI, SEMI, and OUTER join types
 - [ ] Multiple-threaded hash join operator
+- [ ] Perfect join hash table
 
 ### Build Hash Table
 #### Storage Layout
