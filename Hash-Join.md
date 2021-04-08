@@ -4,7 +4,7 @@
 - [PR#90](https://github.com/graphflowdb/graphflowdb/pull/90)
 - [PR#94](https://github.com/graphflowdb/graphflowdb/pull/94)
 
-### Build Hash Table
+### Hash Join Build
 #### Storage Layout
 
 The storage of a simple hash table is divided into two parts: tuple blocks (`htBlocks`) and directory (`htDirectory`).
@@ -25,4 +25,9 @@ During materialization, there are two cases for a list chunk:
 - If it's the key, we would duplicate tuples in build chunks;
 - Else, each list vector is treated as a variable-sized value in the tuple.
 
-### Probe Hash Table
+### Hash Join Probe
+Construction of the output dataChunks:
+- probe side non-key data chunk stay unchanged. (flat will be flat, unflat will be unflat)
+- build side key data chunk and probe side key data chunk are merged. (flat/unflat depends on build side non-key data chunks)
+- build side non-key data chunk: if flat, merge into key; else, keep as separate data chunks
+- if there is no unflat non-key data chunk from build side, we always keep key data chunk as unflat, because all variables/data chunks from build side are merged into the key data chunk
