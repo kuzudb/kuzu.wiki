@@ -1,13 +1,8 @@
 ### Related PRs/Issues:
 - [PR#52](https://github.com/graphflowdb/graphflowdb/pull/52)
 - [PR#78](https://github.com/graphflowdb/graphflowdb/pull/78)
-
-### TODOs:
-- [x] Join hash table
-- [ ] Single-thread join operator for INNER join type
-- [ ] Support of ANTI, SEMI, and OUTER join types
-- [ ] Multiple-threaded hash join operator
-- [ ] Perfect join hash table
+- [PR#90](https://github.com/graphflowdb/graphflowdb/pull/90)
+- [PR#94](https://github.com/graphflowdb/graphflowdb/pull/94)
 
 ### Build Hash Table
 #### Storage Layout
