@@ -1,6 +1,7 @@
 - **Frontend**
    - [Parser](../wiki/Parser)
    - [Binder](../wiki/Binder)
+   - [Optimizer](../wiki/Optimizer)
 - **Processor**
    - [Hash Join](../wiki/Hash-Join)
    - [DataChunksIterator](../wiki/DataChunks-Iterator)
