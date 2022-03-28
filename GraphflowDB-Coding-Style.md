@@ -14,7 +14,7 @@ A header file should follow the following template:
 
 #include “yyy”
 
-Uuing namespace xxx;
+using namespace xxx;
 
 namespace nnn {
 
