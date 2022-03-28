@@ -14,9 +14,9 @@ A header file should follow the following template:
 
 #include “yyy”
 
-Using namespace xxx;
+Uuing namespace xxx;
 
-Namespace nnn {
+namespace nnn {
 
 Class ccc {}
 
