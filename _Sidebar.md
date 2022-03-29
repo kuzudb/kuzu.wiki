@@ -1,3 +1,5 @@
+- **Coding Style**
+   - [Style Reference](../wiki/GraphflowDB-Coding-Style)
 - **Frontend**
    - [Parser](../wiki/Parser)
    - [Binder](../wiki/Binder)
