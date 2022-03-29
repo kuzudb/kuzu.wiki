@@ -14,8 +14,6 @@ A header file should follow the following template:
 
 #include “yyy”
 
-using namespace xxx;
-
 namespace nnn {
 
 Class ccc {}
@@ -23,8 +21,10 @@ Class ccc {}
 } // namespace nnn
 ```
 
-The header file starts with `#pragma once` as the first line with an empty line afterwards. Then the header file goes with `#include` statements and `using namespace` statements.
+The header file starts with `#pragma once` as the first line with an empty line afterwards. Then the header file goes with `#include` statements.
 Finally, main content is wrapped inside `namespace {}`, and notice that we always keep an empty line after the inner most `namespace {`.
+
+### Namespace
 
 ### Function Declarations in header files
 Functions in header files should only contain declarations without implementations, except for following cases:
