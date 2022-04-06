@@ -1,4 +1,3 @@
-# Cast rules
 Our system defines two types of casting named explicit cast and implicit cast.
 
 ## Explicit cast
