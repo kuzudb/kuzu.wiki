@@ -67,4 +67,6 @@ TODOs should include the string TODO in all caps, followed by the name,  bug ID,
 // TODO(bug 12345): remove the "Last visitors" feature.
 ```
 
+## Exceptions
+
 ## Bazel
