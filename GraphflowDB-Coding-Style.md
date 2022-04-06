@@ -110,7 +110,19 @@ Never use `std::auto_ptr`. Instead, use `std::unique_ptr`.
 
 #### Smart pointers as parameters
 
-We use smart pointers (both `unique_ptr` and `shared_ptr`) as a parameter only when we intend to make changes to the ownership. In this case, for `unique_ptr`, we never pass it by reference, such as `void func(unique_ptr<Foo>& foo)`; for `shared_ptr`, we either pass it by value or by reference, such as `Bar::Bar(shared_ptr<Foo> foo): foo{move(foo)} {}` or `string func(shared_ptr<Foo>& foo) { return foo.name; }`. Notice that we pass the `shared_ptr` by value and `move` it when we intend to assign it to another local variable, such as in the constructor; and we pass it by reference when we only intend to read or change its value.
+We use smart pointers (both `unique_ptr` and `shared_ptr`) as a parameter only when we intend to make changes to the ownership. In this case, for `unique_ptr`, we never pass it by reference, such as `void func(unique_ptr<Foo>& foo)`; for `shared_ptr`, we either pass it by value or by reference, such as 
+
+```cpp
+Bar::Bar(shared_ptr<Foo> foo): foo{move(foo)} {}
+``` 
+
+or 
+
+```cpp
+string func(shared_ptr<Foo>& foo) { return foo.name; }
+```
+
+Notice that we pass the `shared_ptr` by value and `move` it when we intend to assign it to another local variable, such as in the constructor; and we pass it by reference when we only intend to read or change its value.
 
 Otherwise, we use raw pointers or references to the object as parameters.
 
