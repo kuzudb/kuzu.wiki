@@ -1,5 +1,7 @@
 - **Coding Style**
    - [Style Reference](../wiki/GraphflowDB-Coding-Style)
+- **Casting Rules**
+   - [Casting Rules](../wiki/Casting-Rules)
 - **Frontend**
    - [Parser](../wiki/Parser)
    - [Binder](../wiki/Binder)
