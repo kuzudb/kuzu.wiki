@@ -69,7 +69,10 @@ Pairs and tuples may be appropriate in generic code where there are not specific
 
 ### Destructors
 
-TODO
+For virtual classes, always add a virtual destructor when it's meant to be manipulated polymorphically, i.e., derived classes have different destructors implemented and to be called. otherwise, it might cause undefined behavior when the deletion of a derived object is through the base class.
+See [this post](https://stackoverflow.com/questions/461203/when-to-use-virtual-destructors) for an example.
+
+"If the static type of the object to be deleted is different from its dynamic type, the static type shall be a base class of the dynamic type of the object to be deleted and the static type shall have a virtual destructor or the behavior is undefined."
 
 ## Ownership and Smart Pointers
 
