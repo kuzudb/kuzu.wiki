@@ -1,1 +1,1 @@
-Welcome to the GraphflowDB wiki!
+Welcome to the Kùzu wiki!
